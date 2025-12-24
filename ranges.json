@@ -1,0 +1,266 @@
+{
+  "balance_sheet": [
+    {
+      "start_page": 117,
+      "end_page": 123,
+      "pages": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "scope": "standalone",
+      "confidence": 0.35,
+      "title": null,
+      "evidence_pages": [
+        117
+      ]
+    },
+    {
+      "start_page": 161,
+      "end_page": 163,
+      "pages": [
+        161,
+        162,
+        163
+      ],
+      "scope": "consolidated",
+      "confidence": 1.0,
+      "title": "Balance Sheet",
+      "evidence_pages": [
+        161,
+        162,
+        163
+      ]
+    }
+  ],
+  "profit_and_loss": [
+    {
+      "start_page": 147,
+      "end_page": 152,
+      "pages": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "scope": "consolidated",
+      "confidence": 1.0,
+      "title": "Profit and Loss",
+      "evidence_pages": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    }
+  ],
+  "cash_flow": [
+    {
+      "start_page": 84,
+      "end_page": 84,
+      "pages": [
+        84
+      ],
+      "scope": "standalone",
+      "confidence": 0.35,
+      "title": null,
+      "evidence_pages": [
+        84
+      ]
+    },
+    {
+      "start_page": 135,
+      "end_page": 137,
+      "pages": [
+        135,
+        136,
+        137
+      ],
+      "scope": "unknown",
+      "confidence": 0.35,
+      "title": "Statement of Cash Flows",
+      "evidence_pages": [
+        135
+      ]
+    }
+  ],
+  "notes": [
+    "The provided pages primarily contain notes to the financial statements, not the full cash flow statement."
+  ],
+  "debug": {
+    "selected_pages_1_based": [
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      161,
+      162,
+      163
+    ],
+    "candidates_top": {
+      "balance_sheet": [
+        [
+          160,
+          71.91162790697675
+        ],
+        [
+          116,
+          71.7228215767635
+        ],
+        [
+          122,
+          69.34362416107382
+        ],
+        [
+          83,
+          55.4824120603015
+        ],
+        [
+          126,
+          55.46692607003891
+        ],
+        [
+          94,
+          49.302345415778255
+        ],
+        [
+          132,
+          42.37200811359026
+        ],
+        [
+          89,
+          41.50716889428919
+        ],
+        [
+          37,
+          20.354248366013074
+        ],
+        [
+          100,
+          16.545762711864406
+        ]
+      ],
+      "profit_and_loss": [
+        [
+          146,
+          81.21897810218978
+        ],
+        [
+          159,
+          74.81807044410414
+        ],
+        [
+          147,
+          74.6083650190114
+        ],
+        [
+          83,
+          60.48241206030151
+        ],
+        [
+          93,
+          50.58120805369127
+        ],
+        [
+          137,
+          50.57391304347826
+        ],
+        [
+          94,
+          49.302345415778255
+        ],
+        [
+          132,
+          32.37200811359026
+        ],
+        [
+          89,
+          31.507168894289187
+        ],
+        [
+          155,
+          21.48453608247423
+        ]
+      ],
+      "cash_flow": [
+        [
+          134,
+          91.82222222222222
+        ],
+        [
+          83,
+          55.4824120603015
+        ],
+        [
+          37,
+          15.354248366013074
+        ],
+        [
+          91,
+          9.834957020057306
+        ],
+        [
+          133,
+          0.39055793991416365
+        ]
+      ]
+    },
+    "heuristic_blocks_0_based": {
+      "balance_sheet": [
+        {
+          "start": 116,
+          "end": 122,
+          "scope": "standalone",
+          "title": null,
+          "score": 71.7228215767635
+        },
+        {
+          "start": 160,
+          "end": 166,
+          "scope": "consolidated",
+          "title": null,
+          "score": 71.91162790697675
+        }
+      ],
+      "profit_and_loss": [
+        {
+          "start": 146,
+          "end": 152,
+          "scope": "unknown",
+          "title": "Statement of Profit and Loss",
+          "score": 81.21897810218978
+        }
+      ],
+      "cash_flow": [
+        {
+          "start": 83,
+          "end": 83,
+          "scope": "standalone",
+          "title": null,
+          "score": 55.4824120603015
+        },
+        {
+          "start": 134,
+          "end": 136,
+          "scope": "unknown",
+          "title": "Statement of Cash Flows",
+          "score": 91.82222222222222
+        }
+      ]
+    },
+    "item8_toc_page_1_based": null
+  }
+}
